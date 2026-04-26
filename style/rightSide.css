@@ -1,0 +1,72 @@
+.right-side {
+  flex: 2;
+  background-color: #d6f5f1;
+  width: 100%;
+  overflow: hidden;
+}
+.main-food {
+  display: flex;
+  gap: 12px;
+  padding: 16px 16px;
+  height: 80px;
+  background-color: #e2e2e2;
+  width: 100%;
+  box-sizing: border-box;
+}
+.main-food-section {
+  flex: 1;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  background-color: #ffff;
+  border: 1px solid #857a7a;
+  border-radius: 6px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.main-food-section:hover{
+  background-color: rgb(194, 245, 255);
+}
+.food {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin: 1rem;
+}
+.food-all {
+  flex: 1 1 400px;
+  max-width: 500px;
+  display: flex;
+  align-items: center;
+  background-color: white;
+  box-shadow: 0px 0px 17px -2px rgba(0, 0, 0, 0.67);
+  border-radius: 10px;
+  overflow: hidden;
+  transition: all .3s ease;
+}
+.food-all:hover {
+  opacity: 0.9;
+  transform: scale(1.05);
+}
+.food-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80px;
+  height: 100%;
+  padding: 12px;
+  background-color: rgb(172, 172, 172);
+}
+.food-img img {
+  width: 100%;
+}
+.food-descrition {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 14px;
+}
+.food-descrition > .price {
+  color: #b30000;
+}

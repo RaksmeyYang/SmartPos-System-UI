@@ -1,0 +1,161 @@
+.left-side {
+  flex: 1;
+  background-color: #9bddf3;
+  width: 600px;
+  height: 100%;
+}
+.top {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+.table {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 140px;
+  gap: 6px;
+  margin-left: 20px;
+}
+.T {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  background-color: #3d3d3d;
+  color: #c0c0c0;
+}
+.table-number {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+.table-number-icon-style {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  background-color: #3d3d3d;
+  color: #e0d0d0;
+}
+.order-place {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 200px;
+  gap: 6px;
+  margin-right: 20px;
+}
+.costomer-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.order-cell {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 50px;
+  background-color: black;
+  color: #c0c0c0;
+}
+.costomer-icon {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+}
+
+.icon {
+  background-color: #020202;
+  color: #e0d0d0;
+}
+.costomer-icon-style {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 75px;
+  height: 60px;
+  background-color: #020202;
+  color: #e0d0d0;
+}
+i {
+  color: #e4e4e4;
+}
+.font {
+  font-family: "Roboto", sans-serif;
+  color: #e0d0d0;
+  font-size: 18px;
+}
+.khmer-font {
+  font-family: "Battambang", sans-serif;
+  color: #e0d0d0;
+  font-size: 20px;
+}
+.orange-bg {
+  background-color: #da8e00;
+}
+.gray-bg {
+  background-color: #3090b0;
+}
+
+.middle {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  flex-wrap: wrap;
+  overflow-y: scroll;
+  max-height: 70vh;
+  gap: 5px;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: #dfdfdf;
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  width: 130px;
+  height: 130px;
+  background-color: #3090b0;
+}
+
+.bottom {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 550px;
+  height: 60px;
+  background-color: white;
+  margin: 26px 18px;
+}
+
+.pay-amount {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #3090b0;
+  width: 50%;
+  height: 100%;
+}
+.recipt {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  background-color: #da8e00;
+  width: 50%;
+  height: 100%;
+}
